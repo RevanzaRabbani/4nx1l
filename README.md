@@ -23,3 +23,4 @@ Designed and built a responsive static web portfolio using semantic HTML, custom
 1. Clone this repository:
    git clone https://github.com/username-kamu/4nx1l.git
 2. Open the project folder and double-click `index.html` to view it in your browser (or run via VS Code Live Server).
+![Uploading image.png…]()
